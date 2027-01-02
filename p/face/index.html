@@ -4,7 +4,7 @@
 <meta name="theme-color" content="#0c100f"><link rel="canonical" href="https://jacksonfan000820.github.io/ai-xiucai/p/face/">
 <meta property="og:type" content="article"><meta property="og:title" content="让照片跟你眨眼、微笑 · AI 秀才">
 <meta property="og:description" content="一张正脸照，一段自拍视频。用 LivePortrait 做一次表情迁移，看看照片里的人会不会跟你同时眨眼。"><meta property="og:url" content="https://jacksonfan000820.github.io/ai-xiucai/p/face/">
-<meta property="og:image" content="https://jacksonfan000820.github.io/ai-xiucai/assets/coast.webp"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://jacksonfan000820.github.io/ai-xiucai/assets/lab-hero.webp"><meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:creator" content="@Jackson47996575">
 
 <link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../styles.css">
@@ -20,7 +20,23 @@
     <div class="layout"><article class="body"><div class="meta"><strong>工具</strong><time>2027-01-02</time></div>
     <h1>让照片跟你眨眼、微笑</h1><p class="lead">一张正脸照，一段自拍视频。用 LivePortrait 做一次表情迁移，看看照片里的人会不会跟你同时眨眼。</p>
     <div class="tags"><a href="../../?q=LivePortrait#library" data-tag="LivePortrait">#LivePortrait</a><a href="../../?q=AI+%E4%BA%BA%E5%83%8F#library" data-tag="AI 人像">#AI 人像</a><a href="../../?q=%E8%A1%A8%E6%83%85%E8%BF%81%E7%A7%BB#library" data-tag="表情迁移">#表情迁移</a></div>
-    <div class="cover"><img class="picture coast" alt="" src="../../assets/coast.webp" loading="lazy"></div><h2>先录一段 5 秒的表情</h2><p>手机架稳，正对镜头。第一秒放松脸部，第二秒慢慢眨一次眼，第三秒抬眉，最后两秒微笑再放松。先别转头，手和头发也别挡住脸。
+    <div class="cover"><svg class="picture" role="img" aria-label="自拍视频动作顺序：放松、眨眼、抬眉、微笑" viewBox="0 0 736 312"><g transform="translate(104 146)">
+            <rect x="-78" y="-104" width="156" height="230" rx="16" fill="#1e302c"/>
+            <g fill="currentColor" stroke="currentColor" color="#d4fcb0" stroke-width="4" stroke-linecap="round">
+            <ellipse rx="48" ry="59" fill="none"/><circle cx="-18" cy="-4" r="4"/><circle cx="18" cy="-4" r="4"/><path d="M-11 18h22" fill="none"/>
+            <text y="100" stroke="none" font-size="20" font-weight="600" text-anchor="middle">01   放松</text></g></g><g transform="translate(280 146)">
+            <rect x="-78" y="-104" width="156" height="230" rx="16" fill="#1e302c"/>
+            <g fill="currentColor" stroke="currentColor" color="#d4fcb0" stroke-width="4" stroke-linecap="round">
+            <ellipse rx="48" ry="59" fill="none"/><path fill="none" d="M-25 -6q7 7 14 0 M11 -6q7 7 14 0"/><path d="M-11 18h22" fill="none"/>
+            <text y="100" stroke="none" font-size="20" font-weight="600" text-anchor="middle">02   眨眼</text></g></g><g transform="translate(456 146)">
+            <rect x="-78" y="-104" width="156" height="230" rx="16" fill="#1e302c"/>
+            <g fill="currentColor" stroke="currentColor" color="#d4fcb0" stroke-width="4" stroke-linecap="round">
+            <ellipse rx="48" ry="59" fill="none"/><circle cx="-18" cy="-4" r="4"/><circle cx="18" cy="-4" r="4"/><path fill="none" d="M-26 -23q8 -6 16 -3 M10 -26q8 -3 16 3"/><path d="M-9 18h18" fill="none"/>
+            <text y="100" stroke="none" font-size="20" font-weight="600" text-anchor="middle">03   抬眉</text></g></g><g transform="translate(632 146)">
+            <rect x="-78" y="-104" width="156" height="230" rx="16" fill="#c6fa76"/>
+            <g fill="currentColor" stroke="currentColor" color="#173022" stroke-width="4" stroke-linecap="round">
+            <ellipse rx="48" ry="59" fill="none"/><circle cx="-18" cy="-4" r="4"/><circle cx="18" cy="-4" r="4"/><path d="M-18 12q18 22 36 0" fill="none"/>
+            <text y="100" stroke="none" font-size="20" font-weight="600" text-anchor="middle">04   微笑</text></g></g></svg></div><h2>先录一段 5 秒的表情</h2><p>手机架稳，正对镜头。第一秒放松脸部，第二秒慢慢眨一次眼，第三秒抬眉，最后两秒微笑再放松。先别转头，手和头发也别挡住脸。
 挑一张你本人或获得许可的单人正脸照，裁掉旁人。照片命名为 face.jpg，视频命名为 drive.mp4。两份素材都留在自己的电脑上。</p><h2>先跑通官方示例</h2><p>在电脑上打开下方的官方仓库。按 README 准备 Git、Conda 与 FFmpeg，下载项目后在 LivePortrait 目录创建 Python 3.10 环境。Windows 或 Linux 按显卡环境选择适配的 PyTorch，再安装 requirements.txt。Apple 芯片的 Mac 使用 requirements_macOS.txt。
 按仓库说明获取预训练权重，放进 pretrained_weights。先不要换素材，运行下面这条命令。
 
