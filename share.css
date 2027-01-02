@@ -1,0 +1,21 @@
+.sharebox{max-width:680px;padding:clamp(38px,7vw,88px) 0 62px}
+.sharehero h1{font-size:clamp(33px,5vw,54px);letter-spacing:-.045em;margin:14px 0}
+.sharehero p{max-width:36em;font-size:17px;line-height:1.8;color:#d1d8d2}
+.ticket{margin-top:28px;padding:clamp(20px,4vw,36px);background:linear-gradient(125deg,#18211c,#111615);border:1px solid #354339;border-radius:19px}
+.ticket label,.ticket h2{font-weight:680;font-size:21px}
+.ticket p,.postnote,.sharefoot,#again{color:var(--muted);font-size:14px}
+.ticket p{margin-top:5px}
+.inputbar{display:flex;background:#0b100e;border:1px solid #435149;border-radius:10px;margin-top:20px;padding:3px 14px;gap:10px}
+.inputbar:focus-within{border-color:var(--green)}
+.inputbar input{flex:1;min-width:0;min-height:46px;outline:none}
+.inputbar button,.postnote a,.sharefoot a,#destinations small{color:var(--green)}
+.ticket .btn{width:100%;margin:14px 0 18px;font-size:16px;min-height:49px}
+#feedback:empty{display:none}
+#feedback{color:#ffd391}
+.postnote,#destinations a{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+#destinations a{padding:20px 14px;background:#0c110e;border:1px solid var(--line);border-radius:10px;margin:16px 0}
+#destinations a:hover{border-color:var(--green)}
+#destinations small{font:14px var(--mono)}
+#destinations span{margin-left:auto;font-size:13px;color:var(--muted)}
+.sharefoot{text-align:center;margin:22px 0}
+@media(max-width:500px){.sharehero p{font-size:15px}.postnote{font-size:12px}.ticket label,.ticket h2{font-size:18px}}
